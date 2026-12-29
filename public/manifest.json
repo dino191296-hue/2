@@ -1,0 +1,10 @@
+{
+  "name": "OurMoney — Quản lý tài chính gia đình",
+  "short_name": "OurMoney",
+  "description": "Ứng dụng quản lý thu chi thời gian thực dành cho hai vợ chồng",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#059669",
+  "lang": "vi"
+}
